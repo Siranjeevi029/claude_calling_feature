@@ -1,0 +1,20 @@
+{
+  "name": "claude-call-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.9.0",
+    "@livekit/rtc-node": "^0.13.0",
+    "alawmulaw": "^6.0.0",
+    "axios": "^1.18.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "livekit-server-sdk": "^2.0.0",
+    "twilio": "^5.3.0",
+    "ws": "^8.21.0"
+  }
+}
